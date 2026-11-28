@@ -5,6 +5,11 @@ Work has been diverged to the original account that includes public repositories
 Reach me at ah.9alah at gmail dot com
 
 
+---
+<img src="./profile/streak.svg" alt="GitHub Streak" width="auto" />
+
+---
+
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
